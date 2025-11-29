@@ -1,0 +1,2 @@
+# FastAPI_2
+FastAPI_2 for GET, POST,  DELECT, PUT
